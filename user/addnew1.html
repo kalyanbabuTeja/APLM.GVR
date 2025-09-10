@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Profile - AIKIT Dashboard</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <!-- Bootstrap CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="vendor/fontawesome/css/all.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="brand">
+                <i class="fas fa-brain brand-icon"></i>
+                <span class="brand-text">AIKIT</span>
+            </div>
+            <button class="sidebar-toggle d-lg-none" id="sidebarToggle">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="sidebar-menu">
+            <!-- Main Navigation -->
+            <div class="menu-section">
+                <div class="menu-section-title">Main</div>
+                <ul class="menu-items">
+                    <li class="menu-item">
+                        <a href="index.html" class="menu-link">
+                            <i class="fas fa-tachometer-alt menu-icon"></i>
+                            <span class="menu-text">Main Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="ai-analytics.html" class="menu-link">
+                            <i class="fas fa-chart-line menu-icon"></i>
+                            <span class="menu-text">Analytics Dashboard</span>
+                            <span class="menu-badge info">Hot</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="ai-social-media-manager.html" class="menu-link">
+                            <i class="fas fa-hashtag menu-icon"></i>
+                            <span class="menu-text">AI SM Dashboard</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="ai-cs-monitor.html" class="menu-link">
+                            <i class="fas fa-headset menu-icon"></i>
+                            <span class="menu-text">AI CS Dashboard</span>
+                            <span class="menu-badge success">New</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- AI Tools -->
+            <div class="menu-section">
+                <div class="menu-section-title">AI Tools</div>
+                <ul class="menu-items">
+                    <li class="menu-item">
+                        <a href="ai-chat.html" class="menu-link">
+                            <i class="fas fa-comments menu-icon"></i>
+                            <span class="menu-text">AI Chat</span>
+                            <span class="menu-badge success">New</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="ai-tld-finder.html" class="menu-link">
+                            <i class="fas fa-globe menu-icon"></i>
+                            <span class="menu-text">AI.TLD Finder</span>
+                            <span class="menu-badge success">New</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="ai-writer.html" class="menu-link">
+                            <i class="fas fa-pen-fancy menu-icon"></i>
+                            <span class="menu-text">AI Writer</span>
+                            <span class="menu-badge warning">Pro</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="ai-image.html" class="menu-link">
+                            <i class="fas fa-image menu-icon"></i>
+                            <span class="menu-text">Image Generator</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="ai-models.html" class="menu-link">
+                            <i class="fas fa-robot menu-icon"></i>
+                            <span class="menu-text">AI Models</span>
+                            <span class="menu-badge warning">24</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="ai-tools-library.html" class="menu-link">
+                            <i class="fas fa-toolbox menu-icon"></i>
+                            <span class="menu-text">Tools Library</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- User Management -->
+            <div class="menu-section">
+                <div class="menu-section-title">User</div>
+                <ul class="menu-items">
+                    <li class="menu-item">
+                        <a href="profile.html" class="menu-link">
+                            <i class="fas fa-user menu-icon"></i>
+                            <span class="menu-text">Profile</span>
+                        </a>
+                        <ul class="submenu-items">
+                            <li><a href="profile.html" class="submenu-link">
+                                <i class="fas fa-user submenu-icon"></i>
+                                <span class="menu-text">View Profile</span>
+                            </a></li>
+                            <li><a href="edit-profile.html" class="submenu-link">
+                                <i class="fas fa-edit submenu-icon"></i>
+                                <span class="menu-text">Edit Profile</span>
+                            </a></li>
+                            <li><a href="user-profile.html" class="submenu-link">
+                                <i class="fas fa-id-card submenu-icon"></i>
+                                <span class="menu-text">User Profile</span>
+                            </a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item">
+                        <a href="settings.html" class="menu-link">
+                            <i class="fas fa-cog menu-icon"></i>
+                            <span class="menu-text">Settings</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Administration -->
+            <div class="menu-section">
+                <div class="menu-section-title">Administration</div>
+                <ul class="menu-items">
+                    <li class="menu-item">
+                        <a href="user-management.html" class="menu-link">
+                            <i class="fas fa-users menu-icon"></i>
+                            <span class="menu-text">User Management</span>
+                            <span class="menu-badge">1247</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="pricing.html" class="menu-link">
+                            <i class="fas fa-credit-card menu-icon"></i>
+                            <span class="menu-text">Plans & Pricing</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Templates -->
+            <div class="menu-section">
+                <div class="menu-section-title">Templates</div>
+                <ul class="menu-items">
+                    <li class="menu-item">
+                        <a href="ui-components.html" class="menu-link">
+                            <i class="fas fa-layer-group menu-icon"></i>
+                            <span class="menu-text">UI Components</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="blank-template.html" class="menu-link">
+                            <i class="fas fa-file-alt menu-icon"></i>
+                            <span class="menu-text">Blank Template</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="maintenance.html" class="menu-link">
+                            <i class="fas fa-tools menu-icon"></i>
+                            <span class="menu-text">Maintenance</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="coming-soon.html" class="menu-link">
+                            <i class="fas fa-clock menu-icon"></i>
+                            <span class="menu-text">Coming Soon</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="404.html" class="menu-link">
+                            <i class="fas fa-exclamation-triangle menu-icon"></i>
+                            <span class="menu-text">404 Error</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="500.html" class="menu-link">
+                            <i class="fas fa-server menu-icon"></i>
+                            <span class="menu-text">500 Error</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Authentication -->
+            <div class="menu-section">
+                <div class="menu-section-title">Authentication</div>
+                <ul class="menu-items">
+                    <li class="menu-item">
+                        <a href="user-login.html" class="menu-link">
+                            <i class="fas fa-sign-in-alt menu-icon"></i>
+                            <span class="menu-text">Login</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="user-register.html" class="menu-link">
+                            <i class="fas fa-user-plus menu-icon"></i>
+                            <span class="menu-text">Register</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="user-register-two-step.html" class="menu-link">
+                            <i class="fas fa-shield-alt menu-icon"></i>
+                            <span class="menu-text">Two-Step Verification</span>
+                            <span class="menu-badge security">Secure</span>
+                        </a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="user-forgot-password.html" class="menu-link">
+                            <i class="fas fa-key menu-icon"></i>
+                            <span class="menu-text">Forgot Password</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="sidebar-footer">
+            <a href="settings.html" class="user-info" style="text-decoration: none; color: inherit;">
+                <div class="user-avatar">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+                <div class="user-details">
+                    <div class="user-name">John Doe</div>
+                    <div class="user-role">Premium User</div>
+                </div>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <button class="sidebar-toggle d-lg-none" id="mobileSidebarToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <button class="sidebar-collapse-toggle d-none d-lg-block" id="sidebarCollapseToggle" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Toggle Sidebar">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1 class="page-title">Edit Profile</h1>
+            </div>
+            <div class="header-right">
+                <div class="header-actions">
+                    <button class="btn btn-icon theme-toggle" id="themeToggle" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Toggle Theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    
+                    <a href="profile.html" class="btn btn-outline-secondary">
+                        <i class="fas fa-arrow-left"></i> Back to Profile
+                    </a>
+                </div>
+                
+                <div class="dropdown user-dropdown">
+                    <button class="btn user-menu-btn" data-bs-toggle="dropdown" aria-expanded="false">
+                        <div class="user-avatar-wrapper">
+                            <img src="assets/images/user-avatar.jpg" alt="User Avatar" class="user-avatar-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="user-avatar-fallback">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="user-info-header d-none d-md-block">
+                            <div class="user-name-header">John Doe</div>
+                            <div class="user-status">
+                                <span class="status-indicator online"></span>
+                                <span class="status-text">Online</span>
+                            </div>
+                        </div>
+                        <i class="fas fa-chevron-down dropdown-arrow"></i>
+                    </button>
+                    <div class="dropdown-menu dropdown-menu-end user-dropdown-menu">
+                        <div class="dropdown-header">
+                            <div class="user-profile-section">
+                                <div class="user-avatar-large">
+                                    <img src="assets/images/user-avatar.jpg" alt="User Avatar" class="user-avatar-img-large" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                    <div class="user-avatar-fallback-large">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                    <div class="status-badge online">
+                                        <i class="fas fa-circle"></i>
+                                    </div>
+                                </div>
+                                <div class="user-details-dropdown">
+                                    <h6 class="user-name-dropdown">John Doe</h6>
+                                    <p class="user-email"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="52383d3a3c7c363d3712373f333b3e7c313d3f">[email&#160;protected]</a></p>
+                                    <div class="user-plan">
+                                        <span class="plan-badge premium">
+                                            <i class="fas fa-crown"></i> Premium User
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item enhanced-item" href="profile.html">
+                            <div class="item-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="item-content">
+                                <span class="item-title">My Profile</span>
+                                <span class="item-subtitle">View and manage profile</span>
+                            </div>
+                            <i class="fas fa-chevron-right item-arrow"></i>
+                        </a>
+                        <a class="dropdown-item enhanced-item" href="edit-profile.html">
+                            <div class="item-icon">
+                                <i class="fas fa-edit"></i>
+                            </div>
+                            <div class="item-content">
+                                <span class="item-title">Edit Profile</span>
+                                <span class="item-subtitle">Update your information</span>
+                            </div>
+                            <i class="fas fa-chevron-right item-arrow"></i>
+                        </a>
+                        <a class="dropdown-item enhanced-item" href="settings.html">
+                            <div class="item-icon">
+                                <i class="fas fa-cog"></i>
+                            </div>
+                            <div class="item-content">
+                                <span class="item-title">Settings</span>
+                                <span class="item-subtitle">Preferences and privacy</span>
+                            </div>
+                            <i class="fas fa-chevron-right item-arrow"></i>
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item enhanced-item help-item" href="#" onclick="showHelpModal()">
+                            <div class="item-icon">
+                                <i class="fas fa-question-circle"></i>
+                            </div>
+                            <div class="item-content">
+                                <span class="item-title">Help & Support</span>
+                                <span class="item-subtitle">Get assistance</span>
+                            </div>
+                            <i class="fas fa-external-link-alt item-arrow"></i>
+                        </a>
+                        <a class="dropdown-item enhanced-item logout-item" href="user-login.html">
+                            <div class="item-icon">
+                                <i class="fas fa-sign-out-alt"></i>
+                            </div>
+                            <div class="item-content">
+                                <span class="item-title">Sign Out</span>
+                                <span class="item-subtitle">Logout from account</span>
+                            </div>
+                            <i class="fas fa-chevron-right item-arrow"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Edit Profile Content -->
+        <div class="content">
+            <form id="editProfileForm">
+                <div class="row g-4">
+                    <!-- Profile Picture Section -->
+                    <div class="col-lg-4">
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <h5 class="card-title">Profile Picture</h5>
+                            </div>
+                            <div class="card-body text-center">
+                                <div class="profile-avatar mb-3">
+                                    <img width="100" src="assets/images/user-avatar.jpg" alt="Profile" class="rounded-circle" id="profileImage">
+                                    <button type="button" class="btn btn-sm btn-primary avatar-edit" onclick="document.getElementById('imageUpload').click()">
+                                        <i class="fas fa-camera"></i>
+                                    </button>
+                                    <input type="file" id="imageUpload" accept="image/*" style="display: none;">
+                                </div>
+                                <p class="text-muted">Upload a new profile picture. JPG or PNG files are allowed.</p>
+                                <button type="button" class="btn btn-outline-danger btn-sm">
+                                    <i class="fas fa-trash"></i> Remove Picture
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Profile Information -->
+                    <div class="col-lg-8">
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <h5 class="card-title">Personal Information</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First Name</label>
+                                        <input type="text" class="form-control" id="firstName" value="John">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last Name</label>
+                                        <input type="text" class="form-control" id="lastName" value="Doe">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" value="john.doe@example.com">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control" id="phone" value="+1 (555) 123-4567">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="company" class="form-label">Company</label>
+                                        <input type="text" class="form-control" id="company" value="TechCorp Inc.">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="jobTitle" class="form-label">Job Title</label>
+                                        <input type="text" class="form-control" id="jobTitle" value="AI Developer & Researcher">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="location" class="form-label">Location</label>
+                                        <input type="text" class="form-control" id="location" value="San Francisco, CA">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="bio" class="form-label">Bio</label>
+                                        <textarea class="form-control" id="bio" rows="4">Passionate AI developer and researcher with over 5 years of experience in machine learning, natural language processing, and computer vision. Currently working on cutting-edge AI solutions and exploring the latest developments in artificial intelligence.</textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Skills Section -->
+                        <div class="dashboard-card mt-4">
+                            <div class="card-header">
+                                <h5 class="card-title">Skills & Expertise</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="mb-3">
+                                    <label for="skillInput" class="form-label">Add Skills</label>
+                                    <div class="input-group">
+                                        <input type="text" class="form-control" id="skillInput" placeholder="Enter a skill and press Enter">
+                                        <button class="btn btn-outline-primary" type="button" id="addSkillBtn">
+                                            <i class="fas fa-plus"></i> Add
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="skills-container">
+                                    <div class="skills-tags" id="skillsTags">
+                                        <span class="skill-tag editable">Machine Learning <i class="fas fa-times"></i></span>
+                                        <span class="skill-tag editable">Deep Learning <i class="fas fa-times"></i></span>
+                                        <span class="skill-tag editable">Python <i class="fas fa-times"></i></span>
+                                        <span class="skill-tag editable">TensorFlow <i class="fas fa-times"></i></span>
+                                        <span class="skill-tag editable">PyTorch <i class="fas fa-times"></i></span>
+                                        <span class="skill-tag editable">Computer Vision <i class="fas fa-times"></i></span>
+                                        <span class="skill-tag editable">NLP <i class="fas fa-times"></i></span>
+                                        <span class="skill-tag editable">Data Science <i class="fas fa-times"></i></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Links -->
+                        <div class="dashboard-card mt-4">
+                            <div class="card-header">
+                                <h5 class="card-title">Social Links</h5>
+                            </div>
+                            <div class="card-body">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="linkedin" class="form-label">LinkedIn</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fab fa-linkedin"></i></span>
+                                            <input type="url" class="form-control" id="linkedin" placeholder="LinkedIn profile URL">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="github" class="form-label">GitHub</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fab fa-github"></i></span>
+                                            <input type="url" class="form-control" id="github" placeholder="GitHub profile URL">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="twitter" class="form-label">Twitter</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fa-brands fa-x-twitter"></i></span>
+                                            <input type="url" class="form-control" id="twitter" placeholder="Twitter profile URL">
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="website" class="form-label">Website</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fas fa-globe"></i></span>
+                                            <input type="url" class="form-control" id="website" placeholder="Personal website URL">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Form Actions -->
+                        <div class="d-flex justify-content-between mt-4">
+                            <button type="button" class="btn btn-outline-secondary" onclick="window.location.href='profile.html'">
+                                <i class="fas fa-times"></i> Cancel
+                            </button>
+                            <div>
+                                <button type="button" class="btn btn-outline-primary me-2">
+                                    <i class="fas fa-eye"></i> Preview
+                                </button>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-save"></i> Save Changes
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- jQuery -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="vendor/jquery/jquery.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
